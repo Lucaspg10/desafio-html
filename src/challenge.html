@@ -1,0 +1,304 @@
+<html>
+  <head>
+      <title>Página - Módulo I - Primeiros Passos com HTML</title>
+  </head>
+  <body>
+    <h1 id="topo">Módulo 1 - Primeiros Passos com HTML<hr></h1>
+    <h2><strong>Índice</strong></h2>
+    <ul>
+      <li><a href="#historia">História dos computadores</a></li>
+      <li><a href="#clients">O que são <i>Clients?</i></a></li>
+      <li><a href="#servers">O que são <i>Servers?</i></a></li>
+      <li><a href="#html">Como é uma estrutura básica de um HTML?</a></li>
+      <li><a href="#listas">Entendendo a diferença entre listas ordenadas e não ordenadas</a></li>
+      <li><a href="#referencia">Links de referência</a><hr></li>
+    </ul>
+
+    <h2 id="historia">História dos computadores <span><i><a href="#topo"><sup>voltar ao início</sup></a></i></span></h2>
+        <p><strong>Imagine:</strong> Antigamente, fazer cálculos era manual ou com máquinas mecânicas gigantes.
+
+            <strong>Evolução em 4 fases simples:</strong>
+            <ol>
+            <li><strong>Os "Gigantes" (1940s):</strong> Primeiros computadores do tamanho de uma sala. Usavam <strong>válvulas</strong> (como lâmpadas frágeis) que queimavam fácil. Só governos e universidades tinham.</li>
+
+            <li><strong>Os "Encolhidos" (1950s-60s):</strong> Inventaram o <strong>transistor</strong> (mini interruptor de energia). Computadores ficaram menores, mais baratos e confiáveis. Empresas começaram a usar.</li>
+
+            <li><strong>Os "Pessoais" (1970s-80s):</strong> Criaram <strong>chips</strong> (muitos transistores juntos). Nasceu o <strong>microcomputador:</strong> Apple, IBM PC. Pessoas comuns começaram a ter em casa.</li>
+
+            <li><strong>Os "Conectados" (1990s-hoje):</strong> <strong>Internet</strong> popularizou. Computadores viraram <strong>notebooks, tablets, smartphones.</strong> Hoje tudo é digital e conectado.</li></p>
+
+        <p><strong>Resumindo:</strong> De máquinas do tamanho de salas que só faziam cálculos → para dispositivos no bolso que acessam todo conhecimento humano.</li></ol><hr></p>
+    
+    <h2 id="clients">O que são <i>Clients? <span><a href="#topo"><sup>voltar ao início</sup></a></span></i></h2> 
+        <p><strong>Pense assim:</strong> Você quer ver um vídeo no YouTube.</p>
+
+        <p><strong>O Client é:</strong> Seu <strong>navegador</strong> (Chrome, Firefox) ou <strong>aplicativo</strong> do YouTube.
+
+        <p><strong>O que ele faz:</strong></p>
+          <ol>
+            <li>Você digita <a href="https://youtube.com" target="_blank">"youtube.com"</a> → Client <strong>pede</strong> a página</li>
+
+            <li>Client <strong>recebe</strong> o vídeo (dados do servidor)</li>
+
+            <li>Client <strong>mostra</strong> o vídeo na sua tela</li>
+
+            <li>Client <strong>executa</strong> o código da página</li>
+          </ol>
+          
+
+          <p><strong>Exemplos de Clients:</strong></p>
+
+          <p><ul>
+              <li><strong>Navegador web</strong> (recebe sites)</li>
+
+              <li><strong>App do banco</strong> (mostra seu saldo)</li>
+
+              <li><strong>WhatsApp</strong> (exibe mensagens)</li>
+
+              <li><strong>Smart TV</strong> (mostra Netflix)</li>
+            </ul></p>
+
+          <p><strong>Client = "Cliente"</strong> → Como você num restaurante: pede, recebe, consome.<hr></p>
+
+    <h2 id="servers">O que são <i>Servers? <span><a href="#topo"><sup>voltar ao início</sup></a></span></i></h2>
+        <p><strong>Continuando o exemplo:</strong> Você quer ver vídeo no YouTube.</p>
+
+        <p><strong>O Server é:</strong> Os <strong>computadores do YouTube</strong> em algum data center.</p>
+
+        <h3>O que ele faz:</h3>
+
+        <p>
+          <ol>
+            <li>Recebe seu <strong>pedido</strong> ("me dê o vídeo X")</li>
+
+            <li><strong>Busca</strong> o vídeo em seus bancos de dados</li>
+
+            <li><strong>Prepara</strong> os dados para enviar</li>
+
+            <li><strong>Envia</strong> o vídeo para seu client</li>
+          </ol>
+        </p>
+
+        <p><strong>Server = "Servidor"</strong> → Como a cozinha do restaurante: recebe pedido, prepara, entrega.</p>
+
+        <h3>Características dos Servers:</h3>
+
+        <p>
+          <ul>
+            <li>Sempre ligados (24 horas/dia)</li>
+
+            <li>Muito potentes (atendem milhões)</li>
+
+            <li>Armazenam tudo (vídeos, fotos, dados)</li>
+
+            <li>Ficam em data centers (salas com milhares deles)</li><hr>
+          </ul>
+        </p>
+
+    <h2 id="html">Como é uma estrutura básica de um HTML? <span><i><a href="#topo"><sup>voltar ao início</sup></a></i></span></h2>
+      <p>HTML é a linguagem que diz ao navegador como mostrar uma página web. Toda página HTML tem uma estrutura básica fixa que funciona como um esqueleto.</p>
+
+        <h3>Partes principais da estrutura HTML:</h3>
+        <h3>1. Declaração do Tipo</h3>
+        <p>No início de todo arquivo HTML, escrevemos uma linha especial que diz: "Este é um documento HTML versão 5". Isso ajuda o navegador a entender como ler o arquivo.</p>
+
+        <h3>2. Elemento HTML</h3>
+        <p>Depois vem a tag HTML que envolve TODO o conteúdo da página. É como a capa de um livro - tudo fica dentro dela.</p>
+
+        <h3>3. Cabeça (HEAD)</h3>
+        <p>Dentro do HTML, temos a seção HEAD. Aqui ficam informações IMPORTANTES que não aparecem visíveis na página, mas são essenciais:</p>
+
+        <p>
+          <ul>
+            <li>Título da página (aparece na aba do navegador)</li>
+
+            <li>Informações sobre o autor e descrição</li>
+
+            <li>Links para arquivos de estilo (CSS)</li>
+
+            <li>Instruções para o navegador</li>
+          </ul>
+        </p>
+
+        <h3>4. Corpo (BODY)</h3>
+        <p>Esta é a parte MAIS IMPORTANTE - tudo que você vê na página fica aqui:</p>
+
+        <p>
+          <ul>
+            <li>Textos e títulos</li>
+
+            <li>Imagens e vídeos</li>
+
+            <li>Botões e formulários</li>
+
+            <li>Links e menus</li>
+
+            <li>Toda a parte visual</li>
+          </ul>
+        </p>
+
+        <h3>Ordem obrigatória:</h3>
+        <p>
+          <ol>
+            <li>Primeiro: Declaração do tipo</li>
+
+            <li>Segundo: Tag HTML abrindo</li>
+
+            <li>Terceiro: Tag HEAD abrindo</li>
+
+            <li>Dentro do HEAD: título e outras informações</li>
+
+            <li>Tag HEAD fechando</li>
+
+            <li>Tag BODY abrindo</li>
+
+            <li>Dentro do BODY: todo conteúdo visível</li>
+
+            <li>Tag BODY fechando</li>
+
+            <li>Tag HTML fechando</li>
+          </ol>
+        </p>
+
+        <h3>Analogia simples:</h3>
+        <p>Pense em uma carta:</p>
+
+        <p>
+          <ul>
+            <li><strong>Sobre envelope</strong> (HEAD): endereço, remetente - não se lê quando abre</li>
+
+            <li><strong>Carta dentro</strong> (BODY): mensagem que você realmente lê</li>
+          </ul>
+        </p>
+        <p>Ou pense em um corpo humano:</p>
+
+        <p>
+          <ul>
+            <li><strong>Cérebro</strong> (HEAD): pensa, comanda, mas não se vê</li>
+
+            <li><strong>Corpo</strong> (BODY): braços, pernas, rosto - tudo visível</li>
+          </ul>
+        </p>
+
+        <h3>Importante saber:</h3>
+        <p>
+          <ul>
+            <li>Todo arquivo HTML precisa ter essa estrutura básica</li>
+
+            <li>Sem essa estrutura, o navegador pode não entender a página</li>
+
+            <li>É como uma receita de bolo: se pular etapas, não funciona</li>
+
+            <li>Depois que essa estrutura básica está pronta, você adiciona o conteúdo dentro do BODY</li>
+          </ul>
+        </p>
+
+        <h3>Resumo visual mental:</h3>
+        <p>Imagine uma caixa grande (HTML). Dentro dela, duas caixas menores: uma transparente (BODY - você vê o conteúdo) e uma opaca (HEAD - não vê, mas existe). Tudo começa com um aviso do que está dentro (declaração).</p>
+
+        <p>É essa estrutura que todo navegador (Chrome, Firefox, Edge) espera encontrar quando abre um <strong>arquivo</strong> HTML.<hr></p>
+
+    
+    <h2 id="listas">Entendendo a diferença entre listas ordenadas e não ordenadas <span><i><a href="#topo"><sup>voltar ao início</sup></a></i></span></h2>
+        <p>Listas em HTML são formas de organizar itens em uma página web. Temos dois tipos principais:</p>
+
+        <h3>Lista ORDENADA</h3>
+        <p>Esta lista mostra itens em uma sequência numérica (1, 2, 3...). Você deve usá-la quando a ordem dos itens for importante.</p>
+
+        <h4>Quando usar lista ordenada:</h4>
+
+        <p>
+          <ul>
+            <li>Para mostrar passos de uma receita</li>
+
+            <li>Para criar instruções de montagem</li>
+
+            <li>Para listar classificações ou rankings</li>
+
+            <li>Para fazer tutoriais passo a passo</li>
+          </ul>
+        </p>
+
+        <p>A lista ordenada começa com a tag OL e termina com /OL. <strong>Cada item da lista fica entre as tags LI e /LI.</strong></p>
+
+        <h3>Lista NÃO ORDENADA</h3>
+
+        <p>Esta lista mostra itens com marcadores (bolinhas, quadrados). Use-a quando a ordem dos itens não importa.</p>
+
+        <h4>Quando usar lista não ordenada:</h4>
+
+        <p>
+          <ul>
+            <li>Para lista de compras</li>
+
+            <li>Para características de um produto</li>
+
+            <li>Para menu de navegação</li>
+
+            <li>Para listar recursos ou benefícios</li>
+          </ul>
+        </p>
+
+        <p>A lista não ordenada começa com a tag UL e termina com /UL. Cada item também fica entre as tags LI e /LI.</p>
+
+        <h3>Diferença prática:</h3>
+        <p>Imagine que você está ensinando alguém a fazer um bolo. Use lista ordenada (com números) porque precisa seguir a ordem correta: primeiro quebrar os ovos, depois misturar a farinha, etc.</p>
+
+        <p>Agora imagine que você está listando ingredientes para comprar. Use lista não ordenada (com bolinhas) porque não importa se compra farinha antes ou depois do açúcar.</p>
+
+        <h3>Como escolher:</h3>
+        <p>Pergunte a si mesmo: "Se eu trocar a ordem dos itens, o sentido muda?" Se a resposta for SIM, use lista ordenada. Se for NÃO, use lista não ordenada.</p>
+
+        <h4>Exemplo visual no navegador:</h4>
+        <p><strong>Lista ordenada aparece como:</strong></p>
+
+        <p>
+          <ol>
+            <li>Primeiro item</li>
+
+            <li>Segundo item</li>
+
+            <li>Terceiro item</li>
+          </ol>
+        </p>
+
+        <p><strong>Lista não ordenada aparece como:</strong></p>
+          <p>
+            <ul>
+              <li>Item um</li>
+              <li>Item dois</li>
+              <li>Item três</li>
+            </ul>
+          </p>
+
+        <p>Ambas usam a mesma tag LI para cada item, mas a "caixa" que envolve todos os itens é diferente: OL para ordenada, UL para não ordenada.<hr></p>
+    <h2 id="referencia">Links de referência <span><i><a href="#topo"><sup>voltar ao início</sup></a></i></span></h2>
+      <ul>
+        <p>História dos Computadores:</p>
+        <li><a href="https://www.todamateria.com.br/historia-e-evolucao-dos-computadores/" target="_blank">Toda Materia - História dos computadores</a></li>
+
+        <li><a href="https://brasilescola.uol.com.br/informatica/evolucao-dos-computadores.htm" target="_blank">Brasil Escola - História da Computação</a></li>
+
+        <p>Client-Server:</p>
+        <li><a href="https://developer.mozilla.org/pt-BR/docs/Learn/Server-side/First_steps/Client-Server_overview" target="_blank">O que é Cliente-Servidor</a></li>
+
+        <p>HTML e Desenvolvimento Web:</p>
+        <li><a href="https://www.w3schools.com/html/" target="_blank">Tutorial HTML para iniciantes</a></li>
+
+        <li><a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank">Guia completo de HTML</a></li>
+
+        <p>Listas em HTML:</p>
+        <li><a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/ul" target="_blank">Como criar listas</a></li>
+
+        <p>Canais de Estudo no YouTube:</p>
+        <li><a href="https://www.youtube.com/c/CursoemV%C3%ADdeo" target="_blank">Curso em Vídeo (Gustavo Guanabara)</a></li>
+
+        <li><a href="https://www.youtube.com/c/RocketSeat" target="_blank">Rocketseat</a></li>
+
+        <p>Pratique Online:</p>
+        <li><a href="https://codepen.io/" target="_blank">CodePen (teste seu código)</a></li>
+
+        <li><a href="https://www.freecodecamp.org/portuguese/learn/" target="_blank">FreeCodeCamp (cursos grátis)</a></li>
+      </ul>
+  </body>
+</html>
